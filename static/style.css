@@ -1,0 +1,9 @@
+body { font-family: 'Segoe UI', sans-serif; background: #eceff1; padding: 20px; }
+.container { max-width: 900px; margin: auto; background: white; padding: 25px; border-radius: 12px; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+input { padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+button { padding: 10px; background: #2c3e50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+button.del { background: #e74c3c; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+th { background: #f8f9fa; }
